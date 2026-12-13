@@ -1695,6 +1695,183 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -5107,7 +5284,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 172.72) (xy 234.95 172.72)
+			(xy 231.14 172.72) (xy 237.49 172.72)
 		)
 		(stroke
 			(width 0)
@@ -5527,16 +5704,6 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 172.72) (xy 220.98 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7dd482eb-2f51-4d51-8bb8-f944f6136010")
-	)
-	(wire
-		(pts
 			(xy 128.27 68.58) (xy 143.51 68.58)
 		)
 		(stroke
@@ -5807,6 +5974,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 172.72) (xy 223.52 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac25710d-3c6d-4f2f-906c-75bb892e2806")
+	)
+	(wire
+		(pts
 			(xy 204.47 167.64) (xy 207.01 167.64)
 		)
 		(stroke
@@ -5837,7 +6014,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 170.18) (xy 213.36 170.18)
+			(xy 204.47 170.18) (xy 215.9 170.18)
 		)
 		(stroke
 			(width 0)
@@ -6347,7 +6524,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 170.18) (xy 234.95 170.18)
+			(xy 223.52 170.18) (xy 237.49 170.18)
 		)
 		(stroke
 			(width 0)
@@ -6456,7 +6633,7 @@
 		(uuid "4705a2cd-b791-4488-8b18-931d29b30442")
 	)
 	(label "JACK_LEFT"
-		(at 234.95 172.72 0)
+		(at 237.49 172.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6556,7 +6733,7 @@
 		(uuid "d81ed553-02e0-4043-8ca7-9de113c463bb")
 	)
 	(label "JACK_RIGHT"
-		(at 234.95 170.18 0)
+		(at 237.49 170.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6607,7 +6784,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "008dd576-e953-42a9-a848-4c6b097b6f93")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR026"
 			(at 180.34 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6667,7 +6844,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR025")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -6685,7 +6862,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "00bf7dc0-a54f-4958-b370-0f617fb60d2c")
-		(property "Reference" "R5"
+		(property "Reference" "R6"
 			(at 137.16 46.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6707,7 +6884,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 132.842 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -6749,7 +6926,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "R5")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -6767,7 +6944,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "016f4203-9253-4cff-9f1a-7b528f71df8b")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR033"
 			(at 317.5 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -6827,7 +7004,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR032")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -7133,7 +7310,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08c27bea-9025-4cad-b053-9321bf328ef3")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR027"
 			(at 185.42 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7193,87 +7370,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR026")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 217.17 170.18 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0becf258-237d-4276-8aed-ff0cba2141cc")
-		(property "Reference" "C17"
-			(at 217.17 162.56 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100uF"
-			(at 217.17 165.1 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 220.98 169.2148 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 217.17 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 217.17 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5f2ac9e7-f31e-4da7-a199-80e11b831855")
-		)
-		(pin "1"
-			(uuid "aff3f358-7b6d-41b5-aab5-c091f148f4d4")
-		)
-		(instances
-			(project "M3-Player"
-				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "C17")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -7599,7 +7696,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 164.7952 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -7659,7 +7756,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "135ed346-6113-4b6c-aa5b-201c8e652240")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR032"
 			(at 317.5 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7719,7 +7816,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR031")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -7759,7 +7856,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 159.7152 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -7819,7 +7916,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ffb3279-1267-443c-b70a-70219d1be59e")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR014"
 			(at 128.27 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -7879,7 +7976,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR013")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -7897,7 +7994,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "207a0259-9f71-410c-954f-99324930af2a")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR025"
 			(at 175.26 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -7957,7 +8054,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR024")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -7997,7 +8094,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 45.4152 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -8057,7 +8154,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "37294d72-84a3-4dd6-9815-db16abdde991")
-		(property "Reference" "R7"
+		(property "Reference" "R8"
 			(at 187.96 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8079,7 +8176,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 183.642 73.66 90)
 			(hide yes)
 			(show_name no)
@@ -8121,7 +8218,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "R7")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -8139,7 +8236,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3b559994-65af-49f1-b770-c41a133301f2")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR029"
 			(at 194.31 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -8199,7 +8296,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR028")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -8239,7 +8336,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 33.9852 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -8299,7 +8396,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42397b56-1e72-45bc-b732-8890e5c5d7cc")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR017"
 			(at 130.81 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -8359,7 +8456,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR016")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -8377,7 +8474,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44d3d1df-dcb7-4361-bbce-9cb194bd8724")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR010"
 			(at 106.68 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -8437,7 +8534,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR033")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -8533,7 +8630,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47799915-6ad1-48c5-9c43-84dfe9b1aaab")
-		(property "Reference" "R3"
+		(property "Reference" "R4"
 			(at 123.19 231.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8555,7 +8652,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 118.872 232.41 90)
 			(hide yes)
 			(show_name no)
@@ -8597,7 +8694,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "R3")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -8637,7 +8734,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 195.2752 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -8805,7 +8902,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 152.0952 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -8887,7 +8984,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 127.9652 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -8947,7 +9044,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "653546f1-feba-4f49-be76-56dec50b7fde")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR031"
 			(at 207.01 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -9007,7 +9104,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR030")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -9025,7 +9122,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "65c6ab28-5fcc-47d6-a5db-127022d8790c")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR018"
 			(at 144.78 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -9085,7 +9182,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR017")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -9103,7 +9200,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "66fa405e-9301-4a84-91c3-9e8a86a65481")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR019"
 			(at 146.05 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -9163,7 +9260,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR018")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -9203,7 +9300,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 68.072 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -9345,7 +9442,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "706e5e45-1094-48a8-933f-5ef3964726a9")
-		(property "Reference" "R4"
+		(property "Reference" "R5"
 			(at 134.62 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9367,7 +9464,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 130.302 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -9409,7 +9506,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "R4")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -9577,7 +9674,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c6ae5eb-c0b7-49ce-bed5-b88198604e93")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR011"
 			(at 109.22 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9637,7 +9734,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR010")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -9655,7 +9752,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "81715eb1-a8f3-47f0-80ae-ac585f6a2a9e")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR024"
 			(at 163.83 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -9715,7 +9812,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR023")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -9733,7 +9830,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "86f432df-4898-44ed-8f80-a0b6912c9c4a")
-		(property "Reference" "R6"
+		(property "Reference" "R7"
 			(at 142.24 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9755,7 +9852,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 137.922 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -9797,7 +9894,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "R6")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -9837,7 +9934,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 183.8452 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -9997,7 +10094,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 195.2752 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -10057,7 +10154,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a2395f63-8816-49ef-845a-50e05ac724e9")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR022"
 			(at 152.4 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -10117,7 +10214,98 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR021")
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 219.71 170.18 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a2fe305f-90e4-4197-a159-afa5f33cc608")
+		(property "Reference" "C17"
+			(at 220.599 162.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220uF"
+			(at 220.599 165.1 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D"
+			(at 215.9 171.1452 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 219.71 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "T495D227K010ATE045"
+			(at 219.71 170.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ef169eee-d519-46e8-98d9-6361eefd20f1")
+		)
+		(pin "1"
+			(uuid "040a018e-56e0-4e11-a14a-8967bc06919b")
+		)
+		(instances
+			(project "M3-Player"
+				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -10135,7 +10323,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ad283aae-bd40-416f-8fec-23443b7ed083")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR020"
 			(at 151.13 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -10195,7 +10383,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR019")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -10213,7 +10401,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ada57d9a-c146-4da0-a2a6-6dbf9e044bc1")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR016"
 			(at 130.81 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -10273,7 +10461,98 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR015")
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 227.33 172.72 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b023da82-9ca6-465d-adb4-0abc584cf56a")
+		(property "Reference" "C18"
+			(at 228.219 165.1 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220uF"
+			(at 228.219 167.64 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D"
+			(at 223.52 173.6852 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 227.33 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "T495D227K010ATE045"
+			(at 227.33 172.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "903788f8-fb4e-41b1-afa8-9e18b504e947")
+		)
+		(pin "1"
+			(uuid "c611c6f8-94c2-4e38-aae5-0f80f68d626c")
+		)
+		(instances
+			(project "M3-Player"
+				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -10313,7 +10592,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 141.9352 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -10529,7 +10808,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b3d7750f-f2b4-407f-bd7e-4b2eaec45144")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR021"
 			(at 151.13 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -10589,7 +10868,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR020")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -10629,7 +10908,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 73.3552 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -10689,7 +10968,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bdd768a8-fa2c-479e-8813-829b00577953")
-		(property "Reference" "R8"
+		(property "Reference" "R3"
 			(at 109.22 165.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10711,7 +10990,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 104.902 166.37 90)
 			(hide yes)
 			(show_name no)
@@ -10753,7 +11032,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "R8")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -10771,7 +11050,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be1b9867-57fb-4fa5-a7f9-637a9fdd094b")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR012"
 			(at 109.22 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -10831,7 +11110,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR011")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -10996,7 +11275,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 147.0152 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -11078,7 +11357,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 78.232 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -11160,7 +11439,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 171.1452 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -11220,7 +11499,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cce4a192-029a-4263-b3b0-cdebabaa2db6")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR013"
 			(at 123.19 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -11280,87 +11559,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 224.79 172.72 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d2f98b73-148b-405e-b154-9e24f07892f1")
-		(property "Reference" "C18"
-			(at 224.79 165.1 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100uF"
-			(at 224.79 167.64 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 220.98 173.6852 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 224.79 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 224.79 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f92ce472-d3d6-42ae-91d0-e0f4c9c03db1")
-		)
-		(pin "1"
-			(uuid "9004d2e3-446b-440b-9578-b2e41318dc78")
-		)
-		(instances
-			(project "M3-Player"
-				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "C18")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -11378,7 +11577,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d62a3fa4-b8e0-4123-bc7a-0fc0629501f2")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR028"
 			(at 194.31 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11438,7 +11637,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR027")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -11534,7 +11733,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d9b2ab84-a632-4739-b049-59b4bc2dde3c")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR023"
 			(at 156.21 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -11594,7 +11793,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR022")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -11634,7 +11833,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 59.3852 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -11694,7 +11893,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1ffbfa4-9894-4127-982a-20e2117776d1")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR015"
 			(at 129.54 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -11754,7 +11953,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR014")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -11794,7 +11993,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 181.3052 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -11876,7 +12075,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 59.3852 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -12014,7 +12213,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed3f7395-935f-4d61-a988-771b58a6c22b")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR030"
 			(at 194.31 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -12074,7 +12273,7 @@
 		(instances
 			(project "M3-Player"
 				(path "/15531a04-5c09-4b43-bbf5-4f6160c74a2e"
-					(reference "#PWR029")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
