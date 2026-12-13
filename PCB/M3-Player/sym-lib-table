@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "lib") (type "KiCad") (uri "/home/franek/hw/M3-Player/PCB/lib/lib.kicad_sym") (options "") (descr ""))
+)

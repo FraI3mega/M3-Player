@@ -625,6 +625,15 @@
       "sort_field": "Reference"
     },
     "bus_aliases": {
+      "I2C": [
+        "SDA",
+        "SCL"
+      ],
+      "I2S": [
+        "DIN",
+        "WCLK",
+        "BCLK"
+      ],
       "USB": [
         "D+",
         "D-"
@@ -670,7 +679,7 @@
         "uuid": "15531a04-5c09-4b43-bbf5-4f6160c74a2e"
       }
     ],
-    "used_designators": "#PWR1-19,C1-4,J1-2,R1-6,U1-3",
+    "used_designators": "#PWR1-33,C1-18,J1-3,R1-8,U1-3",
     "variants": []
   },
   "sheets": [
